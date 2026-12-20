@@ -1,0 +1,11 @@
+{
+  "version": "1.0.54",
+  "notes": "示例清单：说明此版本包含的更新内容。实际发布时由 scripts/release.ps1 覆盖生成。",
+  "pub_date": "2026-12-20T12:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "REPLACE_WITH_CONTENT_OF_LightBI_1.0.54_x64-setup.exe.sig",
+      "url": "https://github.com/Dargonend/lightbi-releases/releases/download/v1.0.54/LightBI_1.0.54_x64-setup.exe"
+    }
+  }
+}
